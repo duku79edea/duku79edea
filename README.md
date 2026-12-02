@@ -65,7 +65,7 @@ Feel free to explore my repositories!
 
 ## 🤝 Connect With Me
 
-- **Codewars:**[Codewars](https://www.codewars.com/users/derichEdea)
+- **Codewars:** [Codewars](https://www.codewars.com/users/derichEdea)
 - **LinkedIn:** [LINKEDIN](https://www.linkedin.com/feed/)
 
 ---
