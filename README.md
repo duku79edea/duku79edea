@@ -65,7 +65,7 @@ Feel free to explore my repositories!
 
 ## 🤝 Connect With Me
 
-- **GitHub:** [@duku79edea](https://github.com/duku79edea)
+- **Codewars:**[Codewars](https://www.codewars.com/users/derichEdea)
 - **LinkedIn:** [LINKEDIN](https://www.linkedin.com/feed/)
 
 ---
