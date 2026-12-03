@@ -14,7 +14,6 @@ I'm a Software Engineering student passionate about technology, problem-solving,
 ## 🛠️ Technologies That I Am Learning
 
 ### Programming Languages
-- C
 - JavaScript
 - HTML5
 - CSS3
